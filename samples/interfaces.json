@@ -1,0 +1,82 @@
+{
+  "name": "Example Agent",
+  "description": "A made-up agent for tests.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "protocolVersion": "1.0",
+      "url": "http://agent.example.com/a2a",
+      "protocolBinding": "JSONRPC"
+    },
+    {
+      "protocolVersion": "1.0",
+      "url": "ftp://agent.example.com",
+      "protocolBinding": "HTTP+JSON"
+    },
+    {
+      "protocolVersion": "1.0",
+      "url": "https://grpc.example.com",
+      "protocolBinding": "GRPC"
+    },
+    {
+      "protocolVersion": "1.0",
+      "url": "grpc.example.com:70000",
+      "protocolBinding": "GRPC"
+    },
+    {
+      "protocolVersion": "1.0",
+      "url": "wss://agent.example.com/socket",
+      "protocolBinding": "WEBSOCKET"
+    },
+    {
+      "url": "https://agent.example.com/a2a",
+      "protocolBinding": "JSONRPC"
+    },
+    5,
+    {
+      "protocolVersion": "1.0",
+      "url": "[::1]:50051",
+      "protocolBinding": "GRPC"
+    },
+    {
+      "protocolVersion": "1.0",
+      "url": "https://agent.example.com/ok",
+      "protocolBinding": "JSONRPC"
+    }
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "echo",
+      "name": "Echo",
+      "description": "Repeats text.",
+      "tags": [
+        "demo"
+      ]
+    },
+    {
+      "id": "count",
+      "name": "Count",
+      "description": "Counts words.",
+      "tags": []
+    }
+  ],
+  "provider": {
+    "url": "https://example.com",
+    "organization": "Example Org"
+  },
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImtleS0xIiwidHlwIjoiSk9TRSIsImprdSI6Imh0dHBzOi8vZXhhbXBsZS5jb20va2V5cy5qc29uIn0",
+      "signature": "bWFkZS11cC1zaWduYXR1cmUtYnl0ZXM"
+    }
+  ]
+}
