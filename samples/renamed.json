@@ -1,0 +1,58 @@
+{
+  "name": "Example Agent",
+  "description": "A made-up agent for tests.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://agent.example.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://agent.example.com/rest",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "grpc.example.com:443",
+      "protocolBinding": "GRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "echo",
+      "name": "Echo",
+      "description": "Repeats text.",
+      "tags": [
+        "demo"
+      ]
+    },
+    {
+      "id": "count",
+      "name": "Count",
+      "description": "Counts words.",
+      "tags": []
+    }
+  ],
+  "provider": {
+    "url": "https://example.com",
+    "organization": "Example Org"
+  },
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImtleS0xIiwidHlwIjoiSk9TRSIsImprdSI6Imh0dHBzOi8vZXhhbXBsZS5jb20va2V5cy5qc29uIn0",
+      "signature": "bWFkZS11cC1zaWduYXR1cmUtYnl0ZXM"
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": true
+}

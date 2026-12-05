@@ -1,0 +1,17 @@
+{
+  "description": "",
+  "version": 5,
+  "supportedInterfaces": [],
+  "capabilities": [],
+  "defaultOutputModes": "text/plain",
+  "provider": {
+    "url": "https://example.com",
+    "organization": "Example Org"
+  },
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImtleS0xIiwidHlwIjoiSk9TRSIsImprdSI6Imh0dHBzOi8vZXhhbXBsZS5jb20va2V5cy5qc29uIn0",
+      "signature": "bWFkZS11cC1zaWduYXR1cmUtYnl0ZXM"
+    }
+  ]
+}
